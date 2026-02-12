@@ -8,15 +8,15 @@
 
 ## 📋 תוכן עניינים
 
-- [מה זה Claude Code?](#מה-זה-claude-code)
-- [דרישות מערכת](#דרישות-מערכת)
-- [שלב 1: הרשמה](#שלב-1-הרשמה-לאתר-anthropic)
-- [שלב 2: הורדה](#שלב-2-הורדת-claude-code)
-- [שלב 3: התקנה](#שלב-3-התקנה)
-- [שלב 4: התחברות](#שלב-4-התחברות)
-- [שלב 5: בדיקה ראשונה](#שלב-5-בדיקה-ראשונה)
-- [פתרון בעיות](#פתרון-בעיות)
-- [דוגמאות שימוש](#דוגמאות-שימוש)
+- [מה זה Claude Code?](#-מה-זה-claude-code)
+- [דרישות מערכת](#-דרישות-מערכת)
+- [שלב 1: הרשמה](#-שלב-1-הרשמה-לאתר-anthropic)
+- [שלב 2: הורדה](#-שלב-2-הורדת-claude-code)
+- [שלב 3: התקנה](#-שלב-3-התקנה)
+- [שלב 4: התחברות](#-שלב-4-התחברות)
+- [שלב 5: בדיקה ראשונה](#-שלב-5-בדיקה-ראשונה)
+- [פתרון בעיות](#-פתרון-בעיות)
+- [דוגמאות שימוש](#-דוגמאות-שימוש)
 
 ---
 
@@ -64,15 +64,22 @@ https://console.anthropic.com
 Anthropic Claude signup
 ```
 
-<p align="center">
-  <img src="screenshots/01-anthropic-homepage.png" alt="דף הבית של Anthropic" width="700">
-</p>
-
 ---
 
 ### 1.2 בחירת שיטת הרשמה
 
 תראה מסך עם 2 אפשרויות:
+
+```
+┌─────────────────────────────────┐
+│  Welcome to Anthropic Claude   │
+│                                 │
+│  🔵 Sign Up with Google         │
+│  📧 Sign Up with Email          │
+│                                 │
+│  Already have account? Sign In  │
+└─────────────────────────────────┘
+```
 
 #### 🎯 מומלץ: הרשמה עם Google (הכי מהיר)
 
@@ -81,10 +88,6 @@ Anthropic Claude signup
 3. לחץ **"Continue"**
 4. אשר הרשאות
 5. ✅ סיימת!
-
-<p align="center">
-  <img src="screenshots/02-google-signup.png" alt="הרשמה עם Google" width="500">
-</p>
 
 ---
 
@@ -97,10 +100,6 @@ Anthropic Claude signup
 5. 📧 פתח את המייל שקיבלת (בדוק גם ב-Spam)
 6. לחץ על הקישור לאישור
 7. ✅ סיימת!
-
-<p align="center">
-  <img src="screenshots/03-email-signup.png" alt="הרשמה עם אימייל" width="500">
-</p>
 
 ---
 
@@ -120,23 +119,23 @@ https://claude.ai/download
 Claude Code download
 ```
 
-<p align="center">
-  <img src="screenshots/04-download-page.png" alt="עמוד הורדות" width="700">
-</p>
-
 ---
 
 ### 2.2 בחר "Download for Windows"
 
 תראה 3 כפתורים:
 
-- 🍎 Download for Mac
-- **🪟 Download for Windows ← לחץ כאן**
-- 🐧 Download for Linux
+```
+┌──────────────────────────────────────┐
+│  Download Claude Code for:           │
+│                                      │
+│  🍎  Download for Mac                │
+│  🪟  Download for Windows  ← לחץ כאן │
+│  🐧  Download for Linux              │
+└──────────────────────────────────────┘
+```
 
-<p align="center">
-  <img src="screenshots/05-download-windows.png" alt="בחירת Windows" width="500">
-</p>
+**לחץ על הכפתור: 🪟 "Download for Windows"**
 
 ---
 
@@ -149,9 +148,14 @@ Claude Code download
 | ⏱️ **זמן** | 2-5 דקות (תלוי באינטרנט) |
 | 📂 **מיקום** | תיקיית Downloads (הורדות) |
 
-<p align="center">
-  <img src="screenshots/06-downloading.png" alt="תהליך הורדה" width="600">
-</p>
+**המסך התחתון של הדפדפן יראה:**
+
+```
+┌───────────────────────────────────────┐
+│ ⬇️  Claude-Code-Windows-Setup.exe    │
+│     [████████████░░░░] 75% - 2 min   │
+└───────────────────────────────────────┘
+```
 
 **המתן עד שההורדה תסתיים (100%).**
 
@@ -170,19 +174,22 @@ Claude Code download
 3. מצא את `Claude-Code-Windows-Setup.exe`
 4. **לחץ פעמיים** על הקובץ
 
-<p align="center">
-  <img src="screenshots/07-open-file.png" alt="פתיחת קובץ" width="600">
-</p>
-
 ---
 
 ### 3.2 אישור אבטחה של Windows
 
 **אם Windows מציג אזהרה:**
 
-<p align="center">
-  <img src="screenshots/08-windows-defender.png" alt="Windows Defender" width="500">
-</p>
+```
+┌────────────────────────────────────┐
+│  Windows protected your PC         │
+│  🛡️                                │
+│  Windows Defender SmartScreen      │
+│  prevented an unrecognized app...  │
+│                                    │
+│  [Don't run]  [More info]          │
+└────────────────────────────────────┘
+```
 
 **אל תדאג! זה תקין.**
 
@@ -194,45 +201,83 @@ Claude Code download
 
 ---
 
-### 3.3 אשף ההתקנה - 5 מסכים
+### 3.3 אשף ההתקנה - 5 מסכים פשוטים
 
-#### מסך 1: ברוכים הבאים
+#### מסך 1️⃣: ברוכים הבאים
 
-<p align="center">
-  <img src="screenshots/09-welcome.png" alt="מסך ברוכים הבאים" width="500">
-</p>
+```
+┌───────────────────────────────────┐
+│  Claude Code Setup Wizard         │
+│                                   │
+│  Welcome to Claude Code           │
+│  Installation Wizard              │
+│                                   │
+│  This will install Claude Code    │
+│  on your computer.                │
+│                                   │
+│  [< Back]  [Next >]  [Cancel]     │
+└───────────────────────────────────┘
+```
 
 **➡️ לחץ "Next"**
 
 ---
 
-#### מסך 2: תנאי שימוש
+#### מסך 2️⃣: תנאי שימוש
 
-<p align="center">
-  <img src="screenshots/10-license.png" alt="תנאי שימוש" width="500">
-</p>
+```
+┌───────────────────────────────────┐
+│  License Agreement                │
+│                                   │
+│  Please read the license terms... │
+│  [█████████████████████████████]  │
+│  [█████████████████████████████]  │
+│                                   │
+│  ☐ I accept the terms             │
+│                                   │
+│  [< Back]  [Next >]  [Cancel]     │
+└───────────────────────────────────┘
+```
 
 1. ✅ סמן: **"I accept the terms"**
 2. **➡️ לחץ "Next"**
 
 ---
 
-#### מסך 3: בחירת תיקייה
+#### מסך 3️⃣: בחירת תיקייה
 
-<p align="center">
-  <img src="screenshots/11-location.png" alt="בחירת מיקום" width="500">
-</p>
+```
+┌───────────────────────────────────┐
+│  Choose Install Location          │
+│                                   │
+│  📁 C:\Program Files\Claude Code  │
+│     [Browse...]                   │
+│                                   │
+│  Space required: 500 MB           │
+│  Space available: 50 GB           │
+│                                   │
+│  [< Back]  [Next >]  [Cancel]     │
+└───────────────────────────────────┘
+```
 
 **💡 השאר את התיקייה כמו שהיא** (ברירת מחדל)
 **➡️ לחץ "Next"**
 
 ---
 
-#### מסך 4: התקנה בפועל
+#### מסך 4️⃣: התקנה בפועל
 
-<p align="center">
-  <img src="screenshots/12-installing.png" alt="תהליך התקנה" width="500">
-</p>
+```
+┌───────────────────────────────────┐
+│  Installing Claude Code...        │
+│                                   │
+│  [████████░░░░░░░░░░░] 40%       │
+│                                   │
+│  Extracting files...              │
+│  Installing components...         │
+│                                   │
+└───────────────────────────────────┘
+```
 
 **⏱️ המתן 2-3 דקות**
 
@@ -243,11 +288,19 @@ Claude Code download
 
 ---
 
-#### מסך 5: סיום
+#### מסך 5️⃣: סיום
 
-<p align="center">
-  <img src="screenshots/13-complete.png" alt="התקנה הושלמה" width="500">
-</p>
+```
+┌───────────────────────────────────┐
+│  Setup Complete ✅                │
+│                                   │
+│  Claude Code has been installed!  │
+│                                   │
+│  ☑ Launch Claude Code now         │
+│                                   │
+│  [Finish]                         │
+└───────────────────────────────────┘
+```
 
 1. ✅ ודא: **"Launch Claude Code now"**
 2. **➡️ לחץ "Finish"**
@@ -273,9 +326,16 @@ Claude Code download
 
 ### 4.1 מסך כניסה
 
-<p align="center">
-  <img src="screenshots/14-signin.png" alt="מסך כניסה" width="500">
-</p>
+```
+┌──────────────────────────────────┐
+│  Welcome to Claude Code 👋       │
+│                                  │
+│  Please sign in to continue      │
+│                                  │
+│  🔵 Sign in with Google          │
+│  📧 Sign in with Email           │
+└──────────────────────────────────┘
+```
 
 ---
 
@@ -293,9 +353,19 @@ Claude Code download
 3. לחץ **"Sign In"**
 4. ✅ מחובר!
 
-<p align="center">
-  <img src="screenshots/15-connecting.png" alt="מתחבר" width="500">
-</p>
+---
+
+### 4.3 טעינה ראשונה
+
+```
+┌──────────────────────────────────┐
+│  Connecting to Claude...         │
+│                                  │
+│  [●●●●●○○○○○] 50%               │
+│                                  │
+│  Setting up your workspace...    │
+└──────────────────────────────────┘
+```
 
 **⏱️ המתן 10-15 שניות**
 
@@ -305,9 +375,25 @@ Claude Code download
 
 ### 5.1 מסך הבית
 
-<p align="center">
-  <img src="screenshots/16-home.png" alt="מסך הבית" width="700">
-</p>
+```
+┌────────────────────────────────────────┐
+│  Claude Code                [_][□][x]  │
+├────────────────────────────────────────┤
+│  📁 Projects  |  💬 Chat  |  ⚙️ Settings │
+├────────────────────────────────────────┤
+│                                        │
+│  👋 שלום!                               │
+│                                        │
+│  אני Claude Code, העוזר AI שלך.        │
+│  איך אני יכול לעזור לך היום?           │
+│                                        │
+│  ┌──────────────────────────────────┐ │
+│  │  כתוב את ההודעה שלך כאן...       │ │
+│  │                                  │ │
+│  └──────────────────────────────────┘ │
+│                             [שלח ↑]   │
+└────────────────────────────────────────┘
+```
 
 ---
 
@@ -323,19 +409,28 @@ Claude Code download
 - על כפתור **"שלח"** ↑
 - או **Enter** במקלדת
 
-<p align="center">
-  <img src="screenshots/17-first-message.png" alt="הודעה ראשונה" width="700">
-</p>
-
 ---
 
 ### 5.3 תקבל תשובה!
 
-אם הכל עובד, Claude יענה לך בעברית.
+אם הכל עובד, Claude יענה לך בעברית:
 
-<p align="center">
-  <img src="screenshots/18-response.png" alt="תשובת Claude" width="700">
-</p>
+```
+┌────────────────────────────────────────┐
+│  💬 אתה:                                │
+│  שלום! תסביר לי מה אתה יכול לעשות      │
+│  בשבילי                                 │
+│                                        │
+│  🤖 Claude Code:                       │
+│  שלום! אני יכול לעזור לך ב:            │
+│  • כתיבת קוד (HTML, CSS, JS, Python)   │
+│  • בניית אתרים ואפליקציות              │
+│  • תיקון באגים                          │
+│  • הסבר קונספטים טכניים                │
+│  • יצירת תיעוד                          │
+│  ...ועוד הרבה!                          │
+└────────────────────────────────────────┘
+```
 
 **🎉 מזל טוב! Claude Code עובד!**
 
@@ -344,6 +439,14 @@ Claude Code download
 ## 🆘 פתרון בעיות
 
 ### ❌ בעיה 1: "Cannot connect to server"
+
+**הסימפטום:**
+```
+┌──────────────────────────────────┐
+│  ❌ Cannot connect to server     │
+│  Please check your connection    │
+└──────────────────────────────────┘
+```
 
 **פתרון:**
 
@@ -355,6 +458,14 @@ Claude Code download
 ---
 
 ### ❌ בעיה 2: "Invalid API Key"
+
+**הסימפטום:**
+```
+┌──────────────────────────────────┐
+│  ❌ Invalid API Key              │
+│  Please sign in again            │
+└──────────────────────────────────┘
+```
 
 **פתרון:**
 
@@ -373,9 +484,9 @@ Claude Code download
 
 ### ❌ בעיה 3: Claude עונה באנגלית
 
-**פתרון:**
+**הסימפטום:** Claude משיב באנגלית גם אחרי שכתבת בעברית.
 
-**העתק והדבק:**
+**פתרון - העתק והדבק:**
 
 ```
 מעכשיו תענה לי תמיד בעברית בלבד, גם אם אני כותב באנגלית. הבנת?
@@ -386,6 +497,8 @@ Claude יזכור ויענה בעברית.
 ---
 
 ### ❌ בעיה 4: התוכנה קורסת
+
+**הסימפטום:** התוכנה נסגרת פתאום או קופאת.
 
 **פתרון:**
 
